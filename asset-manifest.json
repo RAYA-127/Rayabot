@@ -1,7 +1,7 @@
 {
   "files": {
     "main.css": "/Rayabot/static/css/main.056fd66a.css",
-    "main.js": "/Rayabot/static/js/main.b2498bd4.js",
+    "main.js": "/Rayabot/static/js/main.b82b81de.js",
     "static/js/453.d190040c.chunk.js": "/Rayabot/static/js/453.d190040c.chunk.js",
     "static/media/rayadance.mp4": "/Rayabot/static/media/rayadance.38ef9b4aa8435395838a.mp4",
     "static/media/betta.mp4": "/Rayabot/static/media/betta.d77c7582abb7af892752.mp4",
@@ -15,11 +15,11 @@
     "static/media/robot.png": "/Rayabot/static/media/robot.e3cc9cd2a702b7456037.png",
     "index.html": "/Rayabot/index.html",
     "main.056fd66a.css.map": "/Rayabot/static/css/main.056fd66a.css.map",
-    "main.b2498bd4.js.map": "/Rayabot/static/js/main.b2498bd4.js.map",
+    "main.b82b81de.js.map": "/Rayabot/static/js/main.b82b81de.js.map",
     "453.d190040c.chunk.js.map": "/Rayabot/static/js/453.d190040c.chunk.js.map"
   },
   "entrypoints": [
     "static/css/main.056fd66a.css",
-    "static/js/main.b2498bd4.js"
+    "static/js/main.b82b81de.js"
   ]
 }
